@@ -735,6 +735,12 @@
         .conf-photo { margin: 0; border-radius: 10px; overflow: hidden; position: relative; background: #000; }
         .conf-photo img { width: 100%; height: 260px; object-fit: cover; display: block; filter: grayscale(.6); transition: filter .6s ease, transform .9s var(--ease-out); }
         .conf-photo:hover img { filter: none; transform: scale(1.05); }
+        .fw-media.fw-logo { cursor: pointer; display: flex; align-items: center; justify-content: center; }
+        .fw-media.fw-logo::after { display: none; }
+        .fw-media.fw-logo img { width: 78%; height: auto; padding: 0; filter: none; }
+        .fw-item:hover .fw-media.fw-logo img { transform: scale(1.03); }
+        .fw-media.fw-logo-red { background: linear-gradient(180deg, #9b2d24 0%, #7c1f19 100%); border-color: transparent; }
+        @media print { .fw-media.fw-logo-red { background: #fff !important; } .fw-media.fw-logo-red img { filter: invert(1) !important; } }
         .conf-photo figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: .9rem .8rem .55rem; font-size: .75rem; font-weight: 600; color: #fff;
             background: linear-gradient(transparent, rgba(0,0,0,.7)); }
         @media (hover: none) { .fw-media img, .conf-photo img { filter: none; } }
@@ -1096,7 +1102,7 @@
             <div class="cv-actions">
                 <a href="https://drive.google.com/file/d/1O1lxGycDNsCRc2ornhTY9dvZwyFXMGCI/view?usp=share_link" target="_blank" rel="noopener" class="btn btn-primary">Download PDF</a>
                 <button type="button" class="btn btn-secondary" onclick="window.print()">Print</button>
-                <div class="cv-updated">Updated October 2026</div>
+                <div class="cv-updated">Updated November 2026</div>
             </div>
         </div>
     </header>
@@ -1117,7 +1123,7 @@
                 <article class="pillar pillar-ch4">
                     <div class="pillar-main">
                         <h4>1. In vivo imaging of cholinergic integrity</h4>
-                        <p class="pillar-text">Ch4 is small and difficult to delineate with conventional MRI volumetry. Using probabilistic cytoarchitectonic maps, I quantified Ch4 gray-matter density on T1-weighted MRI in 162 PPMI participants and described a candidate subtype of PD mild cognitive impairment (PD-MCI) defined by MRI evidence of Ch4 degeneration. I then added diffusion MRI, estimating Ch4 free water with the regularized bi-tensor model of <a href="https://doi.org/10.1002/mrm.22055" target="_blank" rel="noopener">Pasternak et al. (2009)</a>. In 78 patients with PD, Ch4 gray-matter density and free water were the only basal forebrain measures independently associated with cognition (preprint). Unpublished resting-state fMRI analyses showed that Ch4 connectivity with the attention-related cingulo-opercular network statistically mediated the relationship between Ch4 degeneration and cognition.</p>
+                        <p class="pillar-text">Ch4 is small and difficult to delineate with conventional MRI volumetry. Using probabilistic cytoarchitectonic maps, I quantified Ch4 gray-matter density on T1-weighted MRI in 162 PPMI participants and described a candidate subtype of PD mild cognitive impairment (PD-MCI) defined by MRI evidence of Ch4 degeneration. I then added diffusion MRI, estimating Ch4 free water with the regularized bi-tensor model of <a href="https://doi.org/10.1002/mrm.22055" target="_blank" rel="noopener">Pasternak et al. (2009)</a>. In 78 patients with PD, Ch4 gray-matter density and free water were the only basal forebrain measures independently associated with cognition (preprint). In 81 patients with PD, resting-state Ch4 connectivity with the salience network was associated with cognition beyond Ch4 gray-matter density and free water (under review).</p>
                         <div class="pillar-tools"><span>Papers</span><div class="pt-links"><a href="https://doi.org/10.1016/j.parkreldis.2025.108072" target="_blank" rel="noopener"><em>Parkinsonism Relat Disord</em>, 2025</a><a href="https://doi.org/10.64898/2026.06.08.26355183" target="_blank" rel="noopener">medRxiv, 2026</a></div></div>
                         <div class="pillar-tools"><span>Tools</span><div class="pt-links"><a href="/ch4-subtyper/" target="_blank" rel="noopener">Ch4 Subtyper</a><a href="https://ch4subtyping.negida.com" target="_blank" rel="noopener">Ch4 Subtyping Tool</a></div></div>
                     </div>
@@ -1168,13 +1174,14 @@
                         <p class="fw-ref"><a href="https://doi.org/10.64898/2026.06.08.26355183" target="_blank" rel="noopener">medRxiv preprint, 2026 &rarr;</a></p>
                     </div>
                 </article>
-                <article class="fw-item" data-method="ch4" data-status="ongoing">
+                <article class="fw-item" data-method="ch4" data-status="submitted">
                     <div class="fw-media">
                         <img src="assets/featured/ch4_fc_maps_tile.jpg" alt="Axial slices showing positive (red-yellow) and negative (blue) resting-state connectivity of the Ch4 seed" loading="lazy">
                     </div>
                     <div class="fw-text">
-                        <h3>Ch4&ndash;cingulo-opercular connectivity and cognition in PD (unpublished)</h3>
-                        <p>Resting-state fMRI extends the multimodal Ch4 signature. Ch4 connectivity with the attention-related cingulo-opercular network statistically mediated the relationship between Ch4 degeneration and cognition in unpublished analyses.</p>
+                        <h3>Ch4&ndash;salience connectivity is associated with cognition in PD beyond Ch4 structure (under review)</h3>
+                        <p>We mapped resting-state Ch4 functional connectivity across 12 brain networks in 81 participants with PD (normal cognition, PD-MCI, and PDD). Ch4 connectivity with the salience, action-mode, and language networks was lower across the PD cognitive spectrum. Ch4&ndash;salience connectivity was associated with global cognition beyond Ch4 gray-matter density and free water.</p>
+                        <p class="fw-ref">Manuscript under review, 2026</p>
                     </div>
                 </article>
                 <article class="fw-item" data-method="eeg" data-status="published">
@@ -1218,14 +1225,9 @@
                     </div>
                 </article>
                 <article class="fw-item" data-method="global" data-status="published">
-                    <div class="fw-media fw-stat" aria-label="GNS-I study at a glance">
-                        <div class="fw-stat-grid">
-                            <div><strong data-count="2165">2,165</strong><span>patients</span></div>
-                            <div><strong data-count="100">100</strong><span>hospitals</span></div>
-                            <div><strong data-count="29">29</strong><span>countries</span></div>
-                        </div>
-                        <div class="fw-stat-foot">GNS-I &middot; prospective traumatic brain injury cohort</div>
-                    </div>
+                    <a class="fw-media fw-logo fw-logo-red" href="https://doi.org/10.1038/s41591-026-04600-6" target="_blank" rel="noopener" aria-label="Read the article in Nature Medicine">
+                        <img src="assets/featured/nature_medicine_logo_white.svg" alt="Nature Medicine logo" loading="lazy">
+                    </a>
                     <div class="fw-text">
                         <h3>TBI mortality across 29 countries does not follow a development gradient</h3>
                         <p>This prospective cohort enrolled 2,165 patients with operative or nonoperative TBI at 100 hospitals. In inverse-probability-weighted mixed-effects models, mortality showed no dose-response with the Human Development Index; injury mechanism, demographics, and prehospital access drove the disparities. Role: co-founder of the Global NeuroSurg Research Collaborative; co-principal investigator, steering committee, and writing group.</p>
@@ -1336,7 +1338,7 @@
                 <p class="grant-detail"><strong>Contribution:</strong> EEG and neuroimaging analysis; manuscript preparation.</p>
             </div>
 
-            <h3 class="subsection-title">Independent Projects</h3>
+            <h3 class="subsection-title">Ancillary Studies</h3>
             <div class="grant-entry">
                 <div class="grant-status">Approved ancillary study &middot; 2026&ndash;2027</div>
                 <div class="grant-agency">U.S. POINTER &middot; NIA / Alzheimer's Association</div>
@@ -1347,7 +1349,9 @@
 
             <h3 class="subsection-title">Data Resources</h3>
             <div class="grant-entry">
-                <p class="grant-detail">A4, ADNI (2&ndash;5), ADNI-DoD, AIBL, AMP-PD (Tier 1), Critical Path for Parkinson's (CPP), NACC, OASIS-3, PDBP, PPMI, and U.S. POINTER (imaging secondary analysis); plus the VCU multimodal discovery cohort (n = 111).</p>
+                <p class="grant-detail"><strong>Alzheimer's disease and aging:</strong> A4/LEARN, ADNI (2&ndash;5), ADNI-DoD, ADSP-PHC, AIBL, HABS-HD, NACC, OASIS-3, U.S. POINTER (imaging secondary analysis), and WRAP.</p>
+                <p class="grant-detail"><strong>Parkinson's and Lewy body diseases:</strong> AMP-PD (Tier 1), BioFIND, Critical Path for Parkinson's (CPP), PDBP, and PPMI.</p>
+                <p class="grant-detail"><strong>VCU cohorts:</strong> multimodal MRI discovery cohort (n = 111), Lewy body EEG cohort, and PD polysomnography cohort.</p>
             </div>
         </div>
     </section>
@@ -1356,6 +1360,34 @@
         <div class="section-inner">
             <div class="section-header">
                 <h2>Publications</h2>
+            </div>
+
+            <h3 class="subsection-title pub-year">Manuscripts under review</h3>
+            <div class="pub-list">
+                <div class="pub-entry">
+                    <div class="pub-tags"><span class="ptag t-role">First author</span><span class="ptag t-ad">Alzheimer's disease</span><span class="ptag t-lbd">Lewy body dementia</span><span class="ptag t-note">Under review</span></div>
+                    <p class="pub-cite"><strong class="me">Negida A</strong>, Elnagdy M; Alzheimer's Disease Neuroimaging Initiative. Associations of tau, amyloid-&beta;, &alpha;-synuclein and TDP-43 pathologies with cholinergic basal forebrain atrophy in Alzheimer's and Lewy body disease. Under review. 2026.</p>
+                </div>
+                <div class="pub-entry">
+                    <div class="pub-tags"><span class="ptag t-role">First author</span><span class="ptag t-ad">Alzheimer's disease</span><span class="ptag t-pd">Parkinson's disease</span><span class="ptag t-note">Under review</span></div>
+                    <p class="pub-cite"><strong class="me">Negida A</strong>; Alzheimer's Disease Neuroimaging Initiative. A CSF ratio of neuronal pentraxin 2 to phosphorylated tau can predict dementia in Alzheimer's and Parkinson's diseases. Under review. 2026.</p>
+                </div>
+                <div class="pub-entry">
+                    <div class="pub-tags"><span class="ptag t-role">First author</span><span class="ptag t-ad">Alzheimer's disease</span><span class="ptag t-lbd">Lewy body dementia</span><span class="ptag t-note">Under review</span></div>
+                    <p class="pub-cite"><strong class="me">Negida A</strong>; Alzheimer's Disease Neuroimaging Initiative. <em>APOE</em> &epsilon;4 and nucleus basalis atrophy in Alzheimer's and Lewy body diseases. Under review. 2026.</p>
+                </div>
+                <div class="pub-entry">
+                    <div class="pub-tags"><span class="ptag t-role">First author</span><span class="ptag t-pd">Parkinson's disease</span><span class="ptag t-note">Under review</span></div>
+                    <p class="pub-cite"><strong class="me">Negida A</strong>, Zaman A, Wyman-Chick KA, Miller-Patterson C, Berman BD, Ofori E, Bohnen NI, Barrett MJ. Does nucleus basalis&ndash;network functional connectivity explain cognition in Parkinson's disease beyond structural and free-water imaging? Under review. 2026.</p>
+                </div>
+                <div class="pub-entry">
+                    <div class="pub-tags"><span class="ptag t-role">First author</span><span class="ptag t-pd">Parkinson's disease</span><span class="ptag t-note">Under review</span><span class="ptag t-note">Preprint</span></div>
+                    <p class="pub-cite"><strong class="me">Negida A</strong>, Zaman A, Wyman-Chick KA, Hallak R, Miller-Patterson C, Berman BD, et al. Structural and free-water imaging of cholinergic basal forebrain degeneration in Parkinson's disease. Under review. 2026. Preprint: medRxiv, 2026. <a href="https://doi.org/10.64898/2026.06.08.26355183" target="_blank" rel="noopener">doi:10.64898/2026.06.08.26355183</a></p>
+                </div>
+                <div class="pub-entry">
+                    <div class="pub-tags"><span class="ptag t-role">Senior author</span><span class="ptag t-pd">Parkinson's disease</span><span class="ptag t-note">Under review</span></div>
+                    <p class="pub-cite">Berman BD, Zaman A, Dintino C, Baumgartner AJ, Alattar M, Barrett MJ, <strong class="me">Negida A</strong>. Diffusion tensor image analysis along the perivascular space (DTI-ALPS) index and polysomnographic sleep in Parkinson's disease. Under review. 2026.</p>
+                </div>
             </div>
 
             <h3 class="subsection-title pub-year">2026</h3>
@@ -1383,10 +1415,6 @@
                 <div class="pub-entry">
                     <div class="pub-tags"><span class="ptag t-role">First author</span><span class="ptag t-lbd">Lewy body dementia</span></div>
                     <p class="pub-cite"><strong class="me">Negida A</strong>, Lageman SK, Ono K, Ahsan MM, Mukhopadhyay N, Barrett MJ. Resting-State EEG Features of Cognitive Fluctuations Across the Lewy Body Disease Spectrum. Alzheimer's Research &amp; Therapy (Impact Factor = 8.9). 2026. <a href="https://doi.org/10.1186/s13195-026-02148-8" target="_blank" rel="noopener">doi:10.1186/s13195-026-02148-8</a></p>
-                </div>
-                <div class="pub-entry">
-                    <div class="pub-tags"><span class="ptag t-role">First author</span><span class="ptag t-pd">Parkinson's disease</span><span class="ptag t-note">Preprint</span></div>
-                    <p class="pub-cite"><strong class="me">Negida A</strong>, Zaman A, Wyman-Chick KA, Hallak R, Miller-Patterson C, Berman BD, et al. Multimodal MRI characterization of nucleus basalis of Meynert degeneration: structural atrophy and free-water diffusion in Parkinson's disease cognitive impairment. medRxiv. 2026. <a href="https://doi.org/10.64898/2026.06.08.26355183" target="_blank" rel="noopener">doi:10.64898/2026.06.08.26355183</a></p>
                 </div>
                 <div class="pub-entry">
                     <div class="pub-tags"><span class="ptag t-role">First author</span><span class="ptag t-ad">Alzheimer's disease</span><span class="ptag t-note">Preprint</span></div>
@@ -2180,5 +2208,6 @@
             secs.forEach(s => spy.observe(s));
         })();
     </script>
+<script data-goatcounter="https://ahmednegida.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
